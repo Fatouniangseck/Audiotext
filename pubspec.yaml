@@ -1,0 +1,25 @@
+name: audio_text_converter_complete
+description: Application Flutter complète pour transcription et synthèse audio/texte.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.2.2
+  speech_to_text: ^7.0.0
+  path_provider: ^2.0.14
+  permission_handler: ^12.0.0+1
+  share_plus: ^11.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
+    - assets/text/
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
